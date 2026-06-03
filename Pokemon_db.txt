@@ -1,0 +1,1025 @@
+Bulbasaur/1/Grass, Poison/6.9kg
+Ivysaur/2/Grass, Poison/13.0kg
+Venusaur/3/Grass, Poison/100.0kg
+Charmander/4/Fire/8.5kg
+Charmeleon/5/Fire/19.0kg
+Charizard/6/Fire, Flying/90.5kg
+Squirtle/7/Water/9.0kg
+Wartortle/8/Water/22.5kg
+Blastoise/9/Water/85.5kg
+Caterpie/10/Bug/2.9kg
+Metapod/11/Bug/9.9kg
+Butterfree/12/Bug, Flying/32.0kg
+Weedle/13/Bug, Poison/3.2kg
+Kakuna/14/Bug, Poison/10.0kg
+Beedrill/15/Bug, Poison/29.5kg
+Pidgey/16/Normal, Flying/1.8kg
+Pidgeotto/17/Normal, Flying/30.0kg
+Pidgeot/18/Normal, Flying/39.5kg
+Rattata/19/Normal/3.5kg
+Raticate/20/Normal/18.5kg
+Spearow/21/Normal, Flying/2.0kg
+Fearow/22/Normal, Flying/38.0kg
+Ekans/23/Poison/6.9kg
+Arbok/24/Poison/65.0kg
+Pikachu/25/Electric/6.0kg
+Raichu/26/Electric/30.0kg
+Sandshrew/27/Ground/12.0kg
+Sandslash/28/Ground/29.5kg
+Nidoran♀/29/Poison/7.0kg
+Nidorina/30/Poison/20.0kg
+Nidoqueen/31/Poison, Ground/60.0kg
+Nidoran♂/32/Poison/9.0kg
+Nidorino/33/Poison/19.5kg
+Nidoking/34/Poison, Ground/62.0kg
+Clefairy/35/Fairy/7.5kg
+Clefable/36/Fairy/40.0kg
+Vulpix/37/Fire/9.9kg
+Ninetales/38/Fire/19.9kg
+Jigglypuff/39/Normal, Fairy/5.5kg
+Wigglytuff/40/Normal, Fairy/12.0kg
+Zubat/41/Poison, Flying/7.5kg
+Golbat/42/Poison, Flying/55.0kg
+Oddish/43/Grass, Poison/5.4kg
+Gloom/44/Grass, Poison/8.6kg
+Vileplume/45/Grass, Poison/18.6kg
+Paras/46/Bug, Grass/5.4kg
+Parasect/47/Bug, Grass/29.5kg
+Venonat/48/Bug, Poison/30.0kg
+Venomoth/49/Bug, Poison/12.5kg
+Diglett/50/Ground/0.8kg
+Dugtrio/51/Ground/33.3kg
+Meowth/52/Normal/4.2kg
+Persian/53/Normal/32.0kg
+Psyduck/54/Water/19.6kg
+Golduck/55/Water/76.6kg
+Mankey/56/Fighting/28.0kg
+Primeape/57/Fighting/32.0kg
+Growlithe/58/Fire/19.0kg
+Arcanine/59/Fire/155.0kg
+Poliwag/60/Water/12.4kg
+Poliwhirl/61/Water/20.0kg
+Poliwrath/62/Water, Fighting/54.0kg
+Abra/63/Psychic/19.5kg
+Kadabra/64/Psychic/56.5kg
+Alakazam/65/Psychic/48.0kg
+Machop/66/Fighting/19.5kg
+Machoke/67/Fighting/70.5kg
+Machamp/68/Fighting/130.0kg
+Bellsprout/69/Grass, Poison/4.0kg
+Weepinbell/70/Grass, Poison/6.4kg
+Victreebel/71/Grass, Poison/15.5kg
+Tentacool/72/Water, Poison/45.5kg
+Tentacruel/73/Water, Poison/55.0kg
+Geodude/74/Rock, Ground/20.0kg
+Graveler/75/Rock, Ground/105.0kg
+Golem/76/Rock, Ground/300.0kg
+Ponyta/77/Fire/30.0kg
+Rapidash/78/Fire/95.0kg
+Slowpoke/79/Water, Psychic/36.0kg
+Slowbro/80/Water, Psychic/78.5kg
+Magnemite/81/Electric, Steel/6.0kg
+Magneton/82/Electric, Steel/60.0kg
+Farfetch'd/83/Normal, Flying/15.0kg
+Doduo/84/Normal, Flying/39.2kg
+Dodrio/85/Normal, Flying/85.2kg
+Seel/86/Water/90.0kg
+Dewgong/87/Water, Ice/120.0kg
+Grimer/88/Poison/30.0kg
+Muk/89/Poison/30.0kg
+Shellder/90/Water/4.0kg
+Cloyster/91/Water, Ice/132.5kg
+Gastly/92/Ghost, Poison/0.1kg
+Haunter/93/Ghost, Poison/0.1kg
+Gengar/94/Ghost, Poison/40.5kg
+Onix/95/Rock, Ground/210.0kg
+Drowzee/96/Psychic/32.4kg
+Hypno/97/Psychic/75.6kg
+Krabby/98/Water/6.5kg
+Kingler/99/Water/60.0kg
+Voltorb/100/Electric/10.4kg
+Electrode/101/Electric/66.6kg
+Exeggcute/102/Grass, Psychic/2.5kg
+Exeggutor/103/Grass, Psychic/120.0kg
+Cubone/104/Ground/6.5kg
+Marowak/105/Ground/45.0kg
+Hitmonlee/106/Fighting/49.8kg
+Hitmonchan/107/Fighting/50.2kg
+Lickitung/108/Normal/65.5kg
+Koffing/109/Poison/1.0kg
+Weezing/110/Poison/9.5kg
+Rhyhorn/111/Ground, Rock/115.0kg
+Rhydon/112/Ground, Rock/120.0kg
+Chansey/113/Normal/34.6kg
+Tangela/114/Grass/35.0kg
+Kangaskhan/115/Normal/80.0kg
+Horsea/116/Water/8.0kg
+Seadra/117/Water/17.5kg
+Goldeen/118/Water/15.0kg
+Seaking/119/Water/39.0kg
+Staryu/120/Water/34.5kg
+Starmie/121/Water, Psychic/80.0kg
+Mr. Mime/122/Psychic, Fairy/54.5kg
+Scyther/123/Bug, Flying/56.0kg
+Jynx/124/Ice, Psychic/40.6kg
+Electabuzz/125/Electric/30.0kg
+Magmar/126/Fire/44.5kg
+Pinsir/127/Bug/55.0kg
+Tauros/128/Normal/88.4kg
+Magikarp/129/Water/10.0kg
+Gyarados/130/Water, Flying/235.0kg
+Lapras/131/Water, Ice/220.0kg
+Ditto/132/Normal/4.0kg
+Eevee/133/Normal/6.5kg
+Vaporeon/134/Water/29.0kg
+Jolteon/135/Electric/24.5kg
+Flareon/136/Fire/25.0kg
+Porygon/137/Normal/36.5kg
+Omanyte/138/Rock, Water/7.5kg
+Omastar/139/Rock, Water/35.0kg
+Kabuto/140/Rock, Water/11.5kg
+Kabutops/141/Rock, Water/40.5kg
+Aerodactyl/142/Rock, Flying/59.0kg
+Snorlax/143/Normal/460.0kg
+Articuno/144/Ice, Flying/55.4kg/*
+Zapdos/145/Electric, Flying/52.6kg/*
+Moltres/146/Fire, Flying/60.0kg/*
+Dratini/147/Dragon/3.3kg
+Dragonair/148/Dragon/16.5kg
+Dragonite/149/Dragon, Flying/210.0kg
+Mewtwo/150/Psychic/122.0kg/*
+Mew/151/Psychic/4.0kg/*
+Chikorita/152/Grass/6.4kg
+Bayleef/153/Grass/15.8kg
+Meganium/154/Grass/100.5kg
+Cyndaquil/155/Fire/7.9kg
+Quilava/156/Fire/19kg
+Typhlosion/157/Fire/79.5kg
+Totodile/158/Water/9.5kg
+Croconaw/159/Water/25kg
+Feraligatr/160/Water/88.8kg
+Sentret/161/Normal/6kg
+Furret/162/Normal/32.5kg
+Hoothoot/163/Normal, Flying/21.2kg
+Noctowl/164/Normal, Flying/40.8kg
+Ledyba/165/Bug, Flying/10.8kg
+Ledian/166/Bug, Flying/35.6kg
+Spinarak/167/Bug, Poison/8.5kg
+Ariados/168/Bug, Poison/33.5kg
+Crobat/169/Poison, Flying/75kg
+Chinchou/170/Water, Electric/12kg
+Lanturn/171/Water, Electric/22.5kg
+Pichu/172/Electric/2kg
+Cleffa/173/Fairy/3kg
+Igglybuff/174/Normal, Fairy/1kg
+Togepi/175/Fairy/1.5kg
+Togetic/176/Fairy, Flying/3.2kg
+Natu/177/Psychic, Flying/2kg
+Xatu/178/Psychic, Flying/15kg
+Mareep/179/Electric/7.8kg
+Flaaffy/180/Electric/13.3kg
+Ampharos/181/Electric/61.5kg
+Bellossom/182/Grass/5.8kg
+Marill/183/Water, Fairy/8.5kg
+Azumarill/184/Water, Fairy/28.5kg
+Sudowoodo/185/Rock/38kg
+Politoed/186/Water/33.9kg
+Hoppip/187/Grass, Flying/0.5kg
+Skiploom/188/Grass, Flying/1kg
+Jumpluff/189/Grass, Flying/3kg
+Aipom/190/Normal/11.5kg
+Sunkern/191/Grass/1.8kg
+Sunflora/192/Grass/8.5kg
+Yanma/193/Bug, Flying/38kg
+Wooper/194/Water, Ground/8.5kg
+Quagsire/195/Water, Ground/75kg
+Espeon/196/Psychic/26.5kg
+Umbreon/197/Dark/27kg
+Murkrow/198/Dark, Flying/2.1kg
+Slowking/199/Water, Psychic/79.5kg
+Misdreavus/200/Ghost/1kg
+Unown/201/Psychic/5kg
+Wobbuffet/202/Psychic/28.5kg
+Girafarig/203/Normal, Psychic/41.5kg
+Pineco/204/Bug/7.2kg
+Forretress/205/Bug, Steel/125.8kg
+Dunsparce/206/Normal/14kg
+Gligar/207/Ground, Flying/64.8kg
+Steelix/208/Steel, Ground/400kg
+Snubbull/209/Fairy/7.8kg
+Granbull/210/Fairy/48.7kg
+Qwilfish/211/Water, Poison/3.9kg
+Scizor/212/Bug, Steel/118kg
+Shuckle/213/Bug, Rock/20.5kg
+Heracross/214/Bug, Fighting/54kg
+Sneasel/215/Dark, Ice/28kg
+Teddiursa/216/Normal/8.8kg
+Ursaring/217/Normal/125.8kg
+Slugma/218/Fire/35kg
+Magcargo/219/Fire, Rock/55kg
+Swinub/220/Ice, Ground/6.5kg
+Piloswine/221/Ice, Ground/55.8kg
+Corsola/222/Water, Rock/5kg
+Remoraid/223/Water/12kg
+Octillery/224/Water/28.5kg
+Delibird/225/Ice, Flying/16kg
+Mantine/226/Water, Flying/220kg
+Skarmory/227/Steel, Flying/50.5kg
+Houndour/228/Dark, Fire/10.8kg
+Houndoom/229/Dark, Fire/35kg
+Kingdra/230/Water, Dragon/152kg
+Phanpy/231/Ground/33.5kg
+Donphan/232/Ground/120kg
+Porygon2/233/Normal/32.5kg
+Stantler/234/Normal/71.2kg
+Smeargle/235/Normal/58kg
+Tyrogue/236/Fighting/21kg
+Hitmontop/237/Fighting/48kg
+Smoochum/238/Ice, Psychic/6kg
+Elekid/239/Electric/23.5kg
+Magby/240/Fire/21.4kg
+Miltank/241/Normal/75.5kg
+Blissey/242/Normal/46.8kg
+Raikou/243/Electric/178kg/*
+Entei/244/Fire/198kg/*
+Suicune/245/Water/187kg/*
+Larvitar/246/Rock, Ground/72kg
+Pupitar/247/Rock, Ground/152kg
+Tyranitar/248/Rock, Dark/202kg
+Lugia/249/Psychic, Flying/203kg/*
+Ho-Oh/250/Fire, Flying/199kg/*
+Celebi/251/Psychic, Grass/5kg/*
+Treecko/252/Grass/5.0kg
+Grovyle/253/Grass/21.6kg
+Sceptile/254/Grass/52.2kg
+Torchic/255/Fire/2.5kg
+Combusken/256/Fire, Fighting/19.5kg
+Blaziken/257/Fire, Fighting/52.0kg
+Mudkip/258/Water/7.6kg
+Marshtomp/259/Water, Ground/28.0kg
+Swampert/260/Water, Ground/81.9kg
+Poochyena/261/Dark/13.6kg
+Mightyena/262/Dark/37.0kg
+Zigzagoon/263/Normal/17.5kg
+Linoone/264/Normal/32.5kg
+Wurmple/265/Bug/3.6kg
+Silcoon/266/Bug/10.0kg
+Beautifly/267/Bug, Flying/28.4kg
+Cascoon/268/Bug/11.5kg
+Dustox/269/Bug, Poison/31.6kg
+Lotad/270/Water, Grass/2.6kg
+Lombre/271/Water, Grass/32.5kg
+Ludicolo/272/Water, Grass/55.0kg
+Seedot/273/Grass/4.0kg
+Nuzleaf/274/Grass, Dark/28.0kg
+Shiftry/275/Grass, Dark/59.6kg
+Taillow/276/Normal, Flying/2.3kg
+Swellow/277/Normal, Flying/19.8kg
+Wingull/278/Water, Flying/9.5kg
+Pelipper/279/Water, Flying/28.0kg
+Ralts/280/Psychic, Fairy/6.6kg
+Kirlia/281/Psychic, Fairy/20.2kg
+Gardevoir/282/Psychic, Fairy/48.4kg
+Surskit/283/Bug, Water/1.7kg
+Masquerain/284/Bug, Flying/3.6kg
+Shroomish/285/Grass/4.5kg
+Breloom/286/Grass, Fighting/39.2kg
+Slakoth/287/Normal/24.0kg
+Vigoroth/288/Normal/46.5kg
+Slaking/289/Normal/130.5kg
+Nincada/290/Bug, Ground/5.5kg
+Ninjask/291/Bug, Flying/12.0kg
+Shedinja/292/Bug, Ghost/1.2kg
+Whismur/293/Normal/16.3kg
+Loudred/294/Normal/40.5kg
+Exploud/295/Normal/84.0kg
+Makuhita/296/Fighting/86.4kg
+Hariyama/297/Fighting/253.8kg
+Azurill/298/Normal, Fairy/2.0kg
+Nosepass/299/Rock/97.0kg
+Skitty/300/Normal/11.0kg
+Delcatty/301/Normal/32.6kg
+Sableye/302/Dark, Ghost/11.0kg
+Mawile/303/Steel, Fairy/11.5kg
+Aron/304/Steel, Rock/60.0kg
+Lairon/305/Steel, Rock/120.0kg
+Aggron/306/Steel, Rock/360.0kg
+Meditite/307/Fighting, Psychic/11.2kg
+Medicham/308/Fighting, Psychic/31.5kg
+Electrike/309/Electric/13.9kg
+Manectric/310/Electric/40.2kg
+Plusle/311/Electric/4.2kg
+Minun/312/Electric/4.2kg
+Volbeat/313/Bug/17.7kg
+Illumise/314/Bug/17.7kg
+Roselia/315/Grass, Poison/2.0kg
+Gulpin/316/Poison/10.3kg
+Swalot/317/Poison/80.0kg
+Carvanha/318/Water, Dark/20.8kg
+Sharpedo/319/Water, Dark/88.8kg
+Wailmer/320/Water/130.0kg
+Wailord/321/Water/398.0kg
+Numel/322/Fire, Ground/24.0kg
+Camerupt/323/Fire, Ground/220.0kg
+Torkoal/324/Fire/80.4kg
+Spoink/325/Psychic/30.6kg
+Grumpig/326/Psychic/71.5kg
+Spinda/327/Normal/5.0kg
+Trapinch/328/Ground/15.0kg
+Vibrava/329/Ground, Dragon/15.3kg
+Flygon/330/Ground, Dragon/82.0kg
+Cacnea/331/Grass/51.3kg
+Cacturne/332/Grass, Dark/77.4kg
+Swablu/333/Normal, Flying/1.2kg
+Altaria/334/Dragon, Flying/20.6kg
+Zangoose/335/Normal/40.3kg
+Seviper/336/Poison/52.5kg
+Lunatone/337/Rock, Psychic/168.0kg
+Solrock/338/Rock, Psychic/154.0kg
+Barboach/339/Water, Ground/1.9kg
+Whiscash/340/Water, Ground/23.6kg
+Corphish/341/Water/11.5kg
+Crawdaunt/342/Water, Dark/32.8kg
+Baltoy/343/Ground, Psychic/20.0kg
+Claydol/344/Ground, Psychic/108.0kg
+Lileep/345/Rock, Grass/23.8kg
+Cradily/346/Rock, Grass/60.4kg
+Anorith/347/Rock, Bug/12.5kg
+Armaldo/348/Rock, Bug/68.2kg
+Feebas/349/Water/7.4kg
+Milotic/350/Water/162.0kg
+Castform/351/Normal/0.8kg
+Kecleon/352/Normal/22.0kg
+Shuppet/353/Ghost/2.3kg
+Banette/354/Ghost/12.5kg
+Duskull/355/Ghost/15.0kg
+Dusclops/356/Ghost/30.6kg
+Tropius/357/Grass, Flying/100.0kg
+Chimecho/358/Psychic/1.0kg
+Absol/359/Dark/47.0kg
+Wynaut/360/Psychic/14.0kg
+Snorunt/361/Ice/16.8kg
+Glalie/362/Ice/256.5kg
+Spheal/363/Ice, Water/39.5kg
+Sealeo/364/Ice, Water/87.6kg
+Walrein/365/Ice, Water/150.6kg
+Clamperl/366/Water/52.5kg
+Huntail/367/Water/27.0kg
+Gorebyss/368/Water/22.6kg
+Relicanth/369/Water, Rock/23.4kg
+Luvdisc/370/Water/8.7kg
+Bagon/371/Dragon/42.1kg
+Shelgon/372/Dragon/110.5kg
+Salamence/373/Dragon, Flying/102.6kg
+Beldum/374/Steel, Psychic/95.2kg
+Metang/375/Steel, Psychic/202.5kg
+Metagross/376/Steel, Psychic/550.0kg
+Regirock/377/Rock/230.0kg/*
+Regice/378/Ice/175.0kg/*
+Registeel/379/Steel/205.0kg/*
+Latias/380/Dragon, Psychic/40.0kg/*
+Latios/381/Dragon, Psychic/60.0kg/*
+Kyogre/382/Water/352.0kg/*
+Groudon/383/Ground/950.0kg/*
+Rayquaza/384/Dragon, Flying/206.5kg/*
+Jirachi/385/Steel, Psychic/1.1kg/*
+Deoxys/386/Psychic/60.8kg/*
+Turtwig/387/Grass/10.2kg
+Grotle/388/Grass/97.0kg
+Torterra/389/Grass, Ground/310.0kg
+Chimchar/390/Fire/6.2kg
+Monferno/391/Fire, Fighting/22.0kg
+Infernape/392/Fire, Fighting/55.0kg
+Piplup/393/Water/5.2kg
+Prinplup/394/Water/23.0kg
+Empoleon/395/Water, Steel/84.5kg
+Starly/396/Normal, Flying/2.0kg
+Staravia/397/Normal, Flying/15.5kg
+Staraptor/398/Normal, Flying/24.9kg
+Bidoof/399/Normal/20.0kg
+Bibarel/400/Normal, Water/31.5kg
+Kricketot/401/Bug/2.2kg
+Kricketune/402/Bug/25.5kg
+Shinx/403/Electric/9.5kg
+Luxio/404/Electric/30.5kg
+Luxray/405/Electric/42.0kg
+Budew/406/Grass, Poison/1.2kg
+Roserade/407/Grass, Poison/14.5kg
+Cranidos/408/Rock/31.5kg
+Rampardos/409/Rock/102.5kg
+Shieldon/410/Rock, Steel/57.0kg
+Bastiodon/411/Rock, Steel/149.5kg
+Burmy/412/Bug/3.4kg
+Wormadam/413/Bug, Grass/6.5kg
+Mothim/414/Bug, Flying/23.3kg
+Combee/415/Bug, Flying/3.0kg
+Vespiquen/416/Bug, Flying/38.5kg
+Pachirisu/417/Electric/3.9kg
+Buizel/418/Water/7.0kg
+Floatzel/419/Water/33.5kg
+Cherubi/420/Grass/3.3kg
+Cherrim/421/Grass/9.3kg
+Shellos/422/Water/6.3kg
+Gastrodon/423/Water, Ground/29.9kg
+Ambipom/424/Normal/20.3kg
+Drifloon/425/Ghost, Flying/1.2kg
+Drifblim/426/Ghost, Flying/15.0kg
+Buneary/427/Normal/5.5kg
+Lopunny/428/Normal/33.3kg
+Mismagius/429/Ghost/4.4kg
+Honchkrow/430/Dark, Flying/27.3kg
+Glameow/431/Normal/3.9kg
+Purugly/432/Normal/43.8kg
+Chingling/433/Psychic/0.6kg
+Stunky/434/Poison, Dark/19.2kg
+Skuntank/435/Poison, Dark/38.0kg
+Bronzor/436/Steel, Psychic/60.5kg
+Bronzong/437/Steel, Psychic/187.0kg
+Bonsly/438/Rock/15.0kg
+Mime Jr./439/Psychic, Fairy/13.0kg
+Happiny/440/Normal/24.4kg
+Chatot/441/Normal, Flying/1.9kg
+Spiritomb/442/Ghost, Dark/108.0kg
+Gible/443/Dragon, Ground/20.5kg
+Gabite/444/Dragon, Ground/56.0kg
+Garchomp/445/Dragon, Ground/95.0kg
+Munchlax/446/Normal/105.0kg
+Riolu/447/Fighting/20.2kg
+Lucario/448/Fighting, Steel/54.0kg
+Hippopotas/449/Ground/49.5kg
+Hippowdon/450/Ground/300.0kg
+Skorupi/451/Poison, Bug/12.0kg
+Drapion/452/Poison, Dark/61.5kg
+Croagunk/453/Poison, Fighting/23.0kg
+Toxicroak/454/Poison, Fighting/44.4kg
+Carnivine/455/Grass/27.0kg
+Finneon/456/Water/7.0kg
+Lumineon/457/Water/15.6kg
+Mantyke/458/Water, Flying/65.0kg
+Snover/459/Grass, Ice/50.5kg
+Abomasnow/460/Grass, Ice/135.5kg
+Weavile/461/Dark, Ice/34.0kg
+Magnezone/462/Electric, Steel/180.0kg
+Lickilicky/463/Normal/140.0kg
+Rhyperior/464/Ground, Rock/282.8kg
+Tangrowth/465/Grass/128.6kg
+Electivire/466/Electric/138.6kg
+Magmortar/467/Fire/68.0kg
+Togekiss/468/Fairy, Flying/38.0kg
+Yanmega/469/Bug, Flying/51.5kg
+Leafeon/470/Grass/25.5kg
+Glaceon/471/Ice/25.9kg
+Gliscor/472/Ground, Flying/42.5kg
+Mamoswine/473/Ice, Ground/291.0kg
+Porygon-Z/474/Normal/34.0kg
+Gallade/475/Psychic, Fighting/52.0kg
+Probopass/476/Rock, Steel/340.0kg
+Dusknoir/477/Ghost/106.6kg
+Froslass/478/Ice, Ghost/26.6kg
+Rotom/479/Electric, Ghost/0.3kg
+Uxie/480/Psychic/0.3kg/*
+Mesprit/481/Psychic/0.3kg/*
+Azelf/482/Psychic/0.3kg/*
+Dialga/483/Steel, Dragon/683.0kg/*
+Palkia/484/Water, Dragon/336.0kg/*
+Heatran/485/Fire, Steel/430.0kg/*
+Regigigas/486/Normal/420.0kg/*
+Giratina/487/Ghost, Dragon/750.0kg/*
+Cresselia/488/Psychic/85.6kg/*
+Phione/489/Water/3.1kg
+Manaphy/490/Water/1.4kg
+Darkrai/491/Dark/50.5kg
+Shaymin/492/Grass/2.1kg
+Arceus/493/Normal/320.0kg
+Victini/494/Psychic, Fire/4.0kg/*
+Snivy/495/Grass/8.1kg
+Servine/496/Grass/16.0kg
+Serperior/497/Grass/63.0kg
+Tepig/498/Fire/9.9kg
+Pignite/499/Fire, Fighting/45.5kg
+Emboar/500/Fire, Fighting/150.0kg
+Oshawott/501/Water/5.9kg
+Dewott/502/Water/24.5kg
+Samurott/503/Water/94.6kg
+Patrat/504/Normal/5.0kg
+Watchog/505/Normal/27.0kg
+Lillipup/506/Normal/4.1kg
+Herdier/507/Normal/14.7kg
+Stoutland/508/Normal/61.0kg
+Purrloin/509/Dark/10.1kg
+Liepard/510/Dark/37.5kg
+Pansage/511/Grass/10.5kg
+Simisage/512/Grass/30.5kg
+Pansear/513/Fire/11.0kg
+Simisear/514/Fire/28.0kg
+Panpour/515/Water/13.5kg
+Simipour/516/Water/29.0kg
+Munna/517/Psychic/23.3kg
+Musharna/518/Psychic/60.5kg
+Pidove/519/Normal, Flying/2.1kg
+Tranquill/520/Normal, Flying/15.0kg
+Unfezant/521/Normal, Flying/29.0kg
+Blitzle/522/Electric/29.8kg
+Zebstrika/523/Electric/79.5kg
+Roggenrola/524/Rock/18.0kg
+Boldore/525/Rock/102.0kg
+Gigalith/526/Rock/260.0kg
+Woobat/527/Psychic, Flying/2.1kg
+Swoobat/528/Psychic, Flying/10.5kg
+Drilbur/529/Ground/8.5kg
+Excadrill/530/Ground, Steel/40.4kg
+Audino/531/Normal/31.0kg
+Timburr/532/Fighting/12.5kg
+Gurdurr/533/Fighting/40.0kg
+Conkeldurr/534/Fighting/87.0kg
+Tympole/535/Water/4.5kg
+Palpitoad/536/Water, Ground/17.0kg
+Seismitoad/537/Water, Ground/62.0kg
+Throh/538/Fighting/55.5kg
+Sawk/539/Fighting/33.0kg
+Sewaddle/540/Bug, Grass/2.5kg
+Swadloon/541/Bug, Grass/7.3kg
+Leavanny/542/Bug, Grass/20.5kg
+Venipede/543/Bug, Poison/5.3kg
+Whirlipede/544/Bug, Poison/58.5kg
+Scolipede/545/Bug, Poison/200.5kg
+Cottonee/546/Grass, Fairy/0.6kg
+Whimsicott/547/Grass, Fairy/6.6kg
+Petilil/548/Grass/6.6kg
+Lilligant/549/Grass/16.3kg
+Basculin/550/Water/18.0kg
+Sandile/551/Ground, Dark/15.2kg
+Krokorok/552/Ground, Dark/33.4kg
+Krookodile/553/Ground, Dark/96.3kg
+Darumaka/554/Fire/37.5kg
+Darmanitan/555/Fire/92.9kg
+Maractus/556/Grass/28.0kg
+Dwebble/557/Bug, Rock/14.5kg
+Crustle/558/Bug, Rock/200.0kg
+Scraggy/559/Dark, Fighting/11.8kg
+Scrafty/560/Dark, Fighting/30.0kg
+Sigilyph/561/Psychic, Flying/14.0kg
+Yamask/562/Ghost/1.5kg
+Cofagrigus/563/Ghost/76.5kg
+Tirtouga/564/Water, Rock/16.5kg
+Carracosta/565/Water, Rock/81.0kg
+Archen/566/Rock, Flying/9.5kg
+Archeops/567/Rock, Flying/32.0kg
+Trubbish/568/Poison/31.0kg
+Garbodor/569/Poison/107.3kg
+Zorua/570/Dark/12.5kg
+Zoroark/571/Dark/81.1kg
+Minccino/572/Normal/5.8kg
+Cinccino/573/Normal/7.5kg
+Gothita/574/Psychic/5.8kg
+Gothorita/575/Psychic/18.0kg
+Gothitelle/576/Psychic/44.0kg
+Solosis/577/Psychic/1.0kg
+Duosion/578/Psychic/8.0kg
+Reuniclus/579/Psychic/20.1kg
+Ducklett/580/Water, Flying/5.5kg
+Swanna/581/Water, Flying/24.2kg
+Vanillite/582/Ice/5.7kg
+Vanillish/583/Ice/41.0kg
+Vanilluxe/584/Ice/57.5kg
+Deerling/585/Normal, Grass/19.5kg
+Sawsbuck/586/Normal, Grass/92.5kg
+Emolga/587/Electric, Flying/5.0kg
+Karrablast/588/Bug/5.9kg
+Escavalier/589/Bug, Steel/33.0kg
+Foongus/590/Grass, Poison/1.0kg
+Amoonguss/591/Grass, Poison/10.5kg
+Frillish/592/Water, Ghost/33.0kg
+Jellicent/593/Water, Ghost/135.0kg
+Alomomola/594/Water/31.6kg
+Joltik/595/Bug, Electric/0.6kg
+Galvantula/596/Bug, Electric/14.3kg
+Ferroseed/597/Grass, Steel/18.8kg
+Ferrothorn/598/Grass, Steel/110.0kg
+Klink/599/Steel/21.0kg
+Klang/600/Steel/51.0kg
+Klinklang/601/Steel/81.0kg
+Tynamo/602/Electric/0.3kg
+Eelektrik/603/Electric/22.0kg
+Eelektross/604/Electric/80.5kg
+Elgyem/605/Psychic/9.0kg
+Beheeyem/606/Psychic/34.5kg
+Litwick/607/Ghost, Fire/3.1kg
+Lampent/608/Ghost, Fire/13.0kg
+Chandelure/609/Ghost, Fire/34.3kg
+Axew/610/Dragon/18.0kg
+Fraxure/611/Dragon/36.0kg
+Haxorus/612/Dragon/105.5kg
+Cubchoo/613/Ice/8.5kg
+Beartic/614/Ice/260.0kg
+Cryogonal/615/Ice/148.0kg
+Shelmet/616/Bug/7.7kg
+Accelgor/617/Bug/25.3kg
+Stunfisk/618/Ground, Electric/11.0kg
+Mienfoo/619/Fighting/20.0kg
+Mienshao/620/Fighting/35.5kg
+Druddigon/621/Dragon/139.0kg
+Golett/622/Ground, Ghost/92.0kg
+Golurk/623/Ground, Ghost/330.0kg
+Pawniard/624/Dark, Steel/10.2kg
+Bisharp/625/Dark, Steel/70.0kg
+Bouffalant/626/Normal/94.6kg
+Rufflet/627/Normal, Flying/10.5kg
+Braviary/628/Normal, Flying/41.0kg
+Vullaby/629/Dark, Flying/9.0kg
+Mandibuzz/630/Dark, Flying/39.5kg
+Heatmor/631/Fire/58.0kg
+Durant/632/Bug, Steel/33.0kg
+Deino/633/Dark, Dragon/17.3kg
+Zweilous/634/Dark, Dragon/50.0kg
+Hydreigon/635/Dark, Dragon/160.0kg
+Larvesta/636/Bug, Fire/28.8kg
+Volcarona/637/Bug, Fire/46.0kg
+Cobalion/638/Steel, Fighting/250.0kg/*
+Terrakion/639/Rock, Fighting/260.0kg/*
+Virizion/640/Grass, Fighting/200.0kg/*
+Tornadus/641/Flying/63.0kg/*
+Thundurus/642/Electric, Flying/61.0kg/*
+Reshiram/643/Dragon, Fire/330.0kg/*
+Zekrom/644/Dragon, Electric/345.0kg/*
+Landorus/645/Ground, Flying/68.0kg/*
+Kyurem/646/Dragon, Ice/325.0kg/*
+Keldeo/647/Water, Fighting/48.5kg/*
+Meloetta/648/Normal, Psychic/6.5kg/*
+Genesect/649/Bug, Steel/82.5kg/*
+Chespin/650/Grass/9.0kg
+Quilladin/651/Grass/29.0kg
+Chesnaught/652/Grass, Fighting/90.0kg
+Fennekin/653/Fire/9.4kg
+Braixen/654/Fire/14.5kg
+Delphox/655/Fire, Psychic/39.0kg
+Froakie/656/Water/7.0kg
+Frogadier/657/Water/10.9kg
+Greninja/658/Water, Dark/40.0kg
+Bunnelby/659/Normal/5.0kg
+Diggersby/660/Normal, Ground/42.4kg
+Fletchling/661/Normal, Flying/1.7kg
+Fletchinder/662/Fire, Flying/16.0kg
+Talonflame/663/Fire, Flying/24.5kg
+Scatterbug/664/Bug/2.5kg
+Spewpa/665/Bug/8.4kg
+Vivillon/666/Bug, Flying/17.0kg
+Litleo/667/Fire, Normal/13.5kg
+Pyroar/668/Fire, Normal/81.5kg
+Flabébé/669/Fairy/0.1kg
+Floette/670/Fairy/0.9kg
+Florges/671/Fairy/10.0kg
+Skiddo/672/Grass/31.0kg
+Gogoat/673/Grass/91.0kg
+Pancham/674/Fighting/8.0kg
+Pangoro/675/Fighting, Dark/136.0kg
+Furfrou/676/Normal/28.0kg
+Espurr/677/Psychic/3.5kg
+Meowstic/678/Psychic/8.5kg
+Honedge/679/Steel, Ghost/2.0kg
+Doublade/680/Steel, Ghost/4.5kg
+Aegislash/681/Steel, Ghost/53.0kg
+Spritzee/682/Fairy/0.5kg
+Aromatisse/683/Fairy/15.5kg
+Swirlix/684/Fairy/3.5kg
+Slurpuff/685/Fairy/5.0kg
+Inkay/686/Dark, Psychic/3.5kg
+Malamar/687/Dark, Psychic/47.0kg
+Binacle/688/Rock, Water/31.0kg
+Barbaracle/689/Rock, Water/96.0kg
+Skrelp/690/Poison, Water/7.3kg
+Dragalge/691/Poison, Dragon/81.5kg
+Clauncher/692/Water/8.3kg
+Clawitzer/693/Water/35.3kg
+Helioptile/694/Electric, Normal/6.0kg
+Heliolisk/695/Electric, Normal/21.0kg
+Tyrunt/696/Rock, Dragon/26.0kg
+Tyrantrum/697/Rock, Dragon/270.0kg
+Amaura/698/Rock, Ice/25.2kg
+Aurorus/699/Rock, Ice/225.0kg
+Sylveon/700/Fairy/23.5kg
+Hawlucha/701/Fighting, Flying/21.5kg
+Dedenne/702/Electric, Fairy/2.2kg
+Carbink/703/Rock, Fairy/5.7kg
+Goomy/704/Dragon/2.8kg
+Sliggoo/705/Dragon/17.5kg
+Goodra/706/Dragon/150.5kg
+Klefki/707/Steel, Fairy/3.0kg
+Phantump/708/Ghost, Grass/7.0kg
+Trevenant/709/Ghost, Grass/71.0kg
+Pumpkaboo/710/Ghost, Grass/5.0kg
+Gourgeist/711/Ghost, Grass/12.5kg
+Bergmite/712/Ice/99.5kg
+Avalugg/713/Ice/505.0kg
+Noibat/714/Flying, Dragon/8.0kg
+Noivern/715/Flying, Dragon/85.0kg
+Xerneas/716/Fairy/215.0kg/*
+Yveltal/717/Dark, Flying/203.0kg/*
+Zygarde/718/Dragon, Ground/305.0kg/*
+Diancie/719/Rock, Fairy/8.8kg
+Hoopa/720/Psychic, Ghost/9.0kg
+Volcanion/721/Fire, Water/195.0kg
+Rowlet/722/Grass, Flying/1.5kg
+Dartrix/723/Grass, Flying/16.0kg
+Decidueye/724/Grass, Ghost/36.6kg
+Litten/725/Fire/4.3kg
+Torracat/726/Fire/25.0kg
+Incineroar/727/Fire, Dark/83.0kg
+Popplio/728/Water/7.5kg
+Brionne/729/Water/17.5kg
+Primarina/730/Water, Fairy/44.0kg
+Pikipek/731/Normal, Flying/1.2kg
+Trumbeak/732/Normal, Flying/14.8kg
+Toucannon/733/Normal, Flying/26.0kg
+Yungoos/734/Normal/6.0kg
+Gumshoos/735/Normal/14.2kg
+Grubbin/736/Bug/4.4kg
+Charjabug/737/Bug, Electric/10.5kg
+Vikavolt/738/Bug, Electric/45.0kg
+Crabrawler/739/Fighting/7.0kg
+Crabominable/740/Fighting, Ice/60.0kg
+Oricorio/741/Fire, Flying/3.4kg
+Cutiefly/742/Bug, Fairy/0.2kg
+Ribombee/743/Bug, Fairy/0.5kg
+Rockruff/744/Rock/9.2kg
+Lycanroc/745/Rock/25.0kg
+Wishiwashi/746/Water/0.3kg
+Mareanie/747/Poison, Water/8.0kg
+Toxapex/748/Poison, Water/14.5kg
+Mudbray/749/Ground/110.0kg
+Mudsdale/750/Ground/920.0kg
+Dewpider/751/Water, Bug/4.0kg
+Araquanid/752/Water, Bug/82.0kg
+Fomantis/753/Grass/1.5kg
+Lurantis/754/Grass/18.5kg
+Morelull/755/Grass, Ghost/1.5kg
+Shiinotic/756/Grass, Ghost/11.5kg
+Salandit/757/Poison, Fire/4.8kg
+Salazzle/758/Poison, Fire/22.2kg
+Stufful/759/Normal, Fighting/6.8kg
+Bewear/760/Normal, Fighting/135.0kg
+Bounsweet/761/Grass/0.9kg
+Steenee/762/Grass/8.2kg
+Tsareena/763/Grass/21.4kg
+Comfey/764/Fairy/0.3kg
+Oranguru/765/Normal, Psychic/76.0kg
+Passimian/766/Fighting/82.8kg
+Wimpod/767/Bug, Water/12.0kg
+Golisopod/768/Bug, Water/108.0kg
+Sandygast/769/Ghost, Ground/70.0kg
+Palossand/770/Ghost, Ground/250.0kg
+Pyukumuku/771/Water/1.2kg
+Type: Null/772/Normal/120.5kg/*
+Silvally/773/Normal/100.5kg/*
+Minior/774/Rock, Flying/40.0kg
+Komala/775/Normal/19.9kg
+Turtonator/776/Fire, Rock/212.0kg
+Togedemaru/777/Electric, Steel/3.3kg
+Mimikyu/778/Ghost, Fairy/0.7kg
+Bruxish/779/Water, Psychic/18.6kg
+Drampa/780/Normal, Dragon/185.0kg
+Dhelmise/781/Ghost, Grass/210.0kg
+Jangmo-o/782/Dragon/29.7kg
+Hakamo-o/783/Dragon, Fighting/47.0kg
+Kommo-o/784/Dragon, Fighting/78.2kg
+Tapu Koko/785/Electric, Fairy/20.5kg/*
+Tapu Lele/786/Psychic, Fairy/18.6kg/*
+Tapu Bulu/787/Grass, Fairy/45.5kg/*
+Tapu Fini/788/Water, Fairy/21.2kg/*
+Cosmog/789/Psychic/0.1kg/*
+Cosmoem/790/Psychic/999.9kg/*
+Solgaleo/791/Psychic, Steel/230.0kg/*
+Lunala/792/Psychic, Ghost/120.0kg/*
+Nihilego/793/Rock, Poison/55.5kg/*
+Buzzwole/794/Bug, Fighting/333.6kg/*
+Pheromosa/795/Bug, Fighting/25.0kg/*
+Xurkitree/796/Electric/100.0kg/*
+Celesteela/797/Steel, Flying/999.9kg/*
+Kartana/798/Grass, Steel/0.1kg/*
+Guzzlord/799/Dark, Dragon/888.0kg/*
+Necrozma/800/Psychic/230.0kg/*
+Magearna/801/Steel, Fairy/80.5kg/*
+Marshadow/802/Fighting, Ghost/22.2kg/*
+Poipole/803/Poison/6.7kg/*
+Naganadel/804/Poison, Dragon/150.0kg/*
+Stakataka/805/Rock, Steel/820.0kg/*
+Blacephalon/806/Fire, Ghost/13.0kg
+Zeraora/807/Electric/44.5kg
+Meltan/808/Steel/8.0kg
+Melmetal/809/Steel/800.0kg
+Grookey/810/Grass/5.0kg
+Thwackey/811/Grass/14.0kg
+Rillaboom/812/Grass/90.0kg
+Scorbunny/813/Fire/4.5kg
+Raboot/814/Fire/9.0kg
+Cinderace/815/Fire/33.0kg
+Sobble/816/Water/4.0kg
+Drizzile/817/Water/11.5kg
+Inteleon/818/Water/45.2kg
+Skwovet/819/Normal/2.5kg
+Greedent/820/Normal/6.0kg
+Rookidee/821/Flying/1.8kg
+Corvisquire/822/Flying/16.0kg
+Corviknight/823/Flying, Steel/75.0kg
+Blipbug/824/Bug/8.0kg
+Dottler/825/Bug, Psychic/19.5kg
+Orbeetle/826/Bug, Psychic/40.8kg
+Nickit/827/Dark/8.0kg
+Thievul/828/Dark/19.9kg
+Gossifleur/829/Grass/2.2kg
+Eldegoss/830/Grass/2.5kg
+Wooloo/831/Normal/6.0kg
+Dubwool/832/Normal/43.0kg
+Chewtle/833/Water/8.5kg
+Drednaw/834/Water, Rock/115.5kg
+Yamper/835/Electric/13.5kg
+Boltund/836/Electric/34.0kg
+Rolycoly/837/Rock/12.0kg
+Carkol/838/Rock, Fire/78.0kg
+Coalossal/839/Rock, Fire/310.5kg
+Applin/840/Grass, Dragon/0.5kg
+Flapple/841/Grass, Dragon/1.0kg
+Appletun/842/Grass, Dragon/13.0kg
+Silicobra/843/Ground/7.6kg
+Sandaconda/844/Ground/65.5kg
+Cramorant/845/Flying, Water/18.0kg
+Arrokuda/846/Water/1.0kg
+Barraskewda/847/Water/30.0kg
+Toxel/848/Electric, Poison/11.0kg
+Toxtricity/849/Electric, Poison/40.0kg
+Sizzlipede/850/Fire, Bug/1.0kg
+Centiskorch/851/Fire, Bug/120.0kg
+Clobbopus/852/Fighting/4.0kg
+Grapploct/853/Fighting/39.0kg
+Sinistea/854/Ghost/0.2kg
+Polteageist/855/Ghost/0.4kg
+Hatenna/856/Psychic/3.4kg
+Hattrem/857/Psychic/4.8kg
+Hatterene/858/Psychic, Fairy/5.1kg
+Impidimp/859/Dark, Fairy/5.5kg
+Morgrem/860/Dark, Fairy/12.5kg
+Grimmsnarl/861/Dark, Fairy/61.0kg
+Obstagoon/862/Dark, Normal/46.0kg
+Perrserker/863/Steel/28.0kg
+Cursola/864/Ghost/0.4kg
+Sirfetch'd/865/Fighting/117.0kg
+Mr. Rime/866/Ice, Psychic/58.2kg
+Runerigus/867/Ground, Ghost/66.6kg
+Milcery/868/Fairy/0.3kg
+Alcremie/869/Fairy/0.5kg
+Falinks/870/Fighting/62.0kg
+Pincurchin/871/Electric/1.0kg
+Snom/872/Ice, Bug/3.8kg
+Frosmoth/873/Ice, Bug/42.0kg
+Stonjourner/874/Rock/520.0kg
+Eiscue/875/Ice/89.0kg
+Indeedee/876/Normal, Psychic/28.0kg
+Morpeko/877/Electric, Dark/3.0kg
+Cufant/878/Steel/100.0kg
+Copperajah/879/Steel/650.0kg
+Dracozolt/880/Electric, Dragon/190.0kg
+Arctozolt/881/Electric, Ice/150.0kg
+Dracovish/882/Water, Dragon/215.0kg
+Arctovish/883/Water, Ice/175.0kg
+Duraludon/884/Steel, Dragon/40.0kg
+Dreepy/885/Dragon, Ghost/2.0kg
+Drakloak/886/Dragon, Ghost/11.0kg
+Dragapult/887/Dragon, Ghost/50.0kg
+Zacian/888/Fairy, Steel/355.0kg/*
+Zamazenta/889/Fighting, Steel/785.0kg/*
+Eternatus/890/Poison, Dragon/950.0kg/*
+Kubfu/891/Fighting/12.0kg/*
+Urshifu/892/Fighting, Dark/105.0kg/*
+Zarude/893/Dark, Grass/70.0kg
+Regieleki/894/Electric/145.0kg/*
+Regidrago/895/Dragon/200.0kg/*
+Glastrier/896/Ice/800.0kg/*
+Spectrier/897/Ghost/44.5kg/*
+Calyrex/898/Psychic, Grass/7.7kg/*
+Wyrdeer/899/Normal, Psychic/95.1kg
+Kleavor/900/Bug, Rock/79.0kg
+Ursaluna/901/Ground, Normal/290.0kg
+Basculegion/902/Water, Ghost/110.0kg
+Sneasler/903/Poison, Fighting/43.0kg
+Overqwil/904/Dark, Poison/60.5kg
+Enamorus/905/Fairy, Flying/48.0kg/*
+Sprigatito/906/Grass/4.1kg
+Floragato/907/Grass/12.2kg
+Meowscarada/908/Grass, Dark/31.2kg
+Fuecoco/909/Fire/9.8kg
+Crocalor/910/Fire/30.7kg
+Skeledirge/911/Fire, Ghost/326.5kg
+Quaxly/912/Water/6.1kg
+Quaxwell/913/Water/21.5kg
+Quaquaval/914/Water, Fighting/61.9kg
+Lechonk/915/Normal/10.2kg
+Oinkologne/916/Normal/120.0kg
+Tarountula/917/Bug/4.0kg
+Spidops/918/Bug/16.5kg
+Nymble/919/Bug/1.0kg
+Lokix/920/Bug, Dark/17.5kg
+Pawmi/921/Electric/2.5kg
+Pawmo/922/Electric, Fighting/6.5kg
+Pawmot/923/Electric, Fighting/41.0kg
+Tandemaus/924/Normal/1.8kg
+Maushold/925/Normal/2.3kg
+Fidough/926/Fairy/10.9kg
+Dachsbun/927/Fairy/14.9kg
+Smoliv/928/Grass, Normal/6.5kg
+Dolliv/929/Grass, Normal/11.9kg
+Arboliva/930/Grass, Normal/48.2kg
+Squawkabilly/931/Normal, Flying/2.4kg
+Nacli/932/Rock/16.0kg
+Naclstack/933/Rock/105.0kg
+Garganacl/934/Rock/240.0kg
+Charcadet/935/Fire/10.5kg
+Armarouge/936/Fire, Psychic/85.0kg
+Ceruledge/937/Fire, Ghost/62.0kg
+Tadbulb/938/Electric/0.4kg
+Bellibolt/939/Electric/113.0kg
+Wattrel/940/Electric, Flying/3.6kg
+Kilowattrel/941/Electric, Flying/38.6kg
+Maschiff/942/Dark/16.0kg
+Mabosstiff/943/Dark/61.0kg
+Shroodle/944/Poison, Normal/0.7kg
+Grafaiai/945/Poison, Normal/27.2kg
+Bramblin/946/Grass, Ghost/0.6kg
+Brambleghast/947/Grass, Ghost/6.0kg
+Toedscool/948/Ground, Grass/33.0kg
+Toedscruel/949/Ground, Grass/50.0kg
+Klawf/950/Rock/79.0kg
+Capsakid/951/Grass/3.0kg
+Scovillain/952/Grass, Fire/15.0kg
+Rellor/953/Bug/1.0kg
+Rabsca/954/Bug, Psychic/3.5kg
+Flittle/955/Psychic/1.5kg
+Espathra/956/Psychic/90.0kg
+Tinkatink/957/Fairy, Steel/8.9kg
+Tinkatuff/958/Fairy, Steel/59.1kg
+Tinkaton/959/Fairy, Steel/112.8kg
+Wiglett/960/Water/1.8kg
+Wugtrio/961/Water/5.4kg
+Bombirdier/962/Flying, Dark/42.9kg
+Finizen/963/Water/60.2kg
+Palafin/964/Water/60.2kg
+Varoom/965/Steel, Poison/35.0kg
+Revavroom/966/Steel, Poison/120.0kg
+Cyclizar/967/Dragon, Normal/63.0kg
+Orthworm/968/Steel/310.0kg
+Glimmet/969/Rock, Poison/8.0kg
+Glimmora/970/Rock, Poison/45.0kg
+Greavard/971/Ghost/35.0kg
+Houndstone/972/Ghost/15.0kg
+Flamigo/973/Flying, Fighting/37.0kg
+Cetoddle/974/Ice/45.0kg
+Cetitan/975/Ice/700.0kg
+Veluza/976/Water, Psychic/90.0kg
+Dondozo/977/Water/220.0kg
+Tatsugiri/978/Dragon, Water/8.0kg
+Annihilape/979/Fighting, Ghost/56.0kg
+Clodsire/980/Poison, Ground/223.0kg
+Farigiraf/981/Normal, Psychic/160.0kg
+Dudunsparce/982/Normal/39.2kg
+Kingambit/983/Dark, Steel/120.0kg
+Great Tusk/984/Ground, Fighting/320.0kg
+Scream Tail/985/Fairy, Psychic/8.0kg
+Brute Bonnet/986/Grass, Dark/21.0kg
+Flutter Mane/987/Ghost, Fairy/4.0kg
+Slither Wing/988/Bug, Fighting/92.0kg
+Sandy Shocks/989/Electric, Ground/60.0kg
+Iron Treads/990/Ground, Steel/240.0kg
+Iron Bundle/991/Ice, Water/11.0kg
+Iron Hands/992/Fighting, Electric/380.7kg
+Iron Jugulis/993/Dark, Flying/111.0kg
+Iron Moth/994/Fire, Poison/36.0kg
+Iron Thorns/995/Rock, Electric/303.0kg
+Frigibax/996/Dragon, Ice/17.0kg
+Arctibax/997/Dragon, Ice/30.0kg
+Baxcalibur/998/Dragon, Ice/210.0kg
+Gimmighoul/999/Ghost/5.0kg
+Gholdengo/1000/Steel, Ghost/30.0kg
+Wo-Chien/1001/Dark, Grass/74.2kg/*
+Chien-Pao/1002/Dark, Ice/152.2kg/*
+Ting-Lu/1003/Dark, Ground/699.7kg/*
+Chi-Yu/1004/Dark, Fire/4.9kg/*
+Roaring Moon/1005/Dragon, Dark/380.0kg
+Iron Valiant/1006/Fairy, Fighting/35.0kg
+Koraidon/1007/Fighting, Dragon/303.0kg/*
+Miraidon/1008/Electric, Dragon/240.0kg/*
+Walking Wake/1009/Water, Dragon/280.0kg
+Iron Leaves/1010/Grass, Psychic/125.0kg
+Dipplin/1011/Grass, Dragon/4.4kg
+Poltchageist/1012/Grass, Ghost/1.1kg
+Sinistcha/1013/Grass, Ghost/2.2kg
+Okidogi/1014/Poison, Fighting/92.2kg/*
+Munkidori/1015/Poison, Psychic/12.2kg/*
+Fezandipiti/1016/Poison, Fairy/30.1kg/*
+Ogerpon/1017/Grass/39.8kg/*
+Archaludon/1018/Steel, Dragon/60.0kg
+Hydrapple/1019/Grass, Dragon/5.4kg
+Gouging Fire/1020/Fire, Dragon/590.0kg
+Raging Bolt/1021/Electric, Dragon/480.0kg
+Iron Boulder/1022/Rock, Psychic/310.0kg
+Iron Crown/1023/Steel, Psychic/156.0kg
+Terapagos/1024/Normal/7.7kg/*
+Pecharunt/1025/Poison, Ghost/0.3kg/*
